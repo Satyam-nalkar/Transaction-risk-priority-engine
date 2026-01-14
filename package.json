@@ -1,0 +1,13 @@
+{
+  "name": "transaction-risk-priority-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rule-based Transaction Risk & Priority Engine (case study)",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

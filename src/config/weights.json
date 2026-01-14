@@ -1,0 +1,39 @@
+{
+  "amountSlabs": [
+    { "min": 0, "max": 999, "points": 2, "label": "Small amount" },
+    { "min": 1000, "max": 9999, "points": 8, "label": "Moderate amount" },
+    { "min": 10000, "max": 49999, "points": 15, "label": "High amount" },
+    { "min": 50000, "max": 99999, "points": 28, "label": "Very high amount" },
+    { "min": 100000, "max": null, "points": 40, "label": "Extreme amount" }
+  ],
+  "typePoints": {
+    "UPI": 5,
+    "Wallet": 8,
+    "Card": 12,
+    "NetBanking": 10,
+    "UNKNOWN": 6
+  },
+  "customerRiskPoints": {
+    "Low": 5,
+    "Medium": 15,
+    "High": 30,
+    "UNKNOWN": 10
+  },
+  "timePoints": {
+    "Business Hours": 0,
+    "Non-Business Hours": 12,
+    "UNKNOWN": 6
+  },
+  "newMerchantPoints": {
+    "Yes": 18,
+    "No": 0,
+    "UNKNOWN": 8
+  },
+  "failureCount": {
+    "pointsPerFailure": 7,
+    "maxPoints": 28
+  },
+  "multipliers": {
+    "highRiskCustomerExtraMultiplier": 1.15
+  }
+}
